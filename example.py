@@ -31,7 +31,7 @@ def fetch(queries, region, fmt, max_ads):
         "format": fmt,
         "maxAdsPerQuery": max_ads,
     })
-    return list(client.dataset(run["defaultDatasetId"]).iterate_items())
+    return list(client.dataset(run.default_dataset_id).iterate_items())
 
 
 def parse(ts):
