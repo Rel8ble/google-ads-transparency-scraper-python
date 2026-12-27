@@ -4,7 +4,7 @@ Get every Google Search, YouTube, Shopping, Maps and Play ad a company runs, str
 
 This repo is a small tutorial and a runnable example around the Apify actor [rel8ble/google-ads-transparency-scraper](https://apify.com/rel8ble/google-ads-transparency-scraper).
 
-> I built this actor; it's a paid tool on Apify ($0.045 per 1,000 ads, no start fee). Apify's free plan gives $5 of monthly credit, which covers about 110,000 ads.
+> I built this actor; it's a paid tool on Apify ($0.20 per 1,000 ads, no start fee). Apify's free plan gives $5 of monthly credit, which covers about 110,000 ads.
 
 ## What you can do with it
 
